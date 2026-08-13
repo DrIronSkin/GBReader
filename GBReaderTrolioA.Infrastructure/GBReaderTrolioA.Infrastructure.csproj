@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MySql.Data" Version="8.0.31" />
+    <PackageReference Include="Ncss.Analyzer" Version="1.0.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GBReaderTrolioA.Domains\GBReaderTrolioA.Domains.csproj" />
+    <ProjectReference Include="..\GBReaderTrolioA.Repository\GBReaderTrolioA.Repository.csproj" />
+  </ItemGroup>
+	<ItemGroup>
+		<AdditionalFiles Include="../CodeMetricsConfig.txt" />
+	</ItemGroup>
+
+</Project>

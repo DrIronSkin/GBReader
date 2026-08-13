@@ -1,0 +1,31 @@
+# Build
+bin/
+obj/
+build/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / IntelliJ
+.idea/
+*.sln.iml
+*.DotSettings.user
+
+# NuGet
+packages/
+*.nupkg
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Ignore generated artifacts
+**/bin/**
+**/obj/**

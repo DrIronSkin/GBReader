@@ -1,0 +1,42 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="GBReaderTrolioA.Avalonia.Views.MenuView">
+
+
+	<DockPanel>
+		<StackPanel Classes="view" Orientation="Vertical" DockPanel.Dock="Top" Margin="16"  Spacing="8" HorizontalAlignment="Center" >
+			<Grid ColumnDefinitions="1000, 4, 128">
+				<TextBox x:Name="BookSearch" Watermark="Rechercher un livre" Grid.Column="0"></TextBox>
+				<Button Click="SearchBook_Click"  Grid.Column="2">Rechercher</Button>
+			</Grid>
+		</StackPanel>
+
+		<StackPanel DockPanel.Dock="Left">
+			<TextBlock x:Name="noBook"></TextBlock>
+			<ScrollViewer VerticalScrollBarVisibility="Visible" Height="450" Width="200">
+				<StackPanel x:Name="allBook">
+				</StackPanel>
+			</ScrollViewer>
+		</StackPanel>
+
+		<StackPanel DockPanel.Dock="Bottom" Height="300"  HorizontalAlignment="Center" Spacing="8">
+			<TextBlock>Vue d'ensemble</TextBlock>
+			<TextBlock x:Name="BookAuthor">Auteur du livre</TextBlock>
+			<TextBlock x:Name="BookTitle">Titre du livre</TextBlock>
+			<TextBlock x:Name="BookIsbn">ISBN du livre</TextBlock>
+			<TextBlock x:Name="BookSummary">Résumé du livre</TextBlock>
+			<Button Click="Search_Click">Lire</Button>
+		</StackPanel>
+		
+		<StackPanel DockPanel.Dock="Right">
+			<Button Click="Stats_CLick">Voir les Statistiques</Button>
+		</StackPanel>
+			
+	</DockPanel>
+
+	
+
+</UserControl>
